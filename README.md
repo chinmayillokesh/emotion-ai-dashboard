@@ -20,4 +20,4 @@ streamlit run app.py
 http://localhost:8501
 
 ## Extra Notes
-First run of DeepFace may download AI models (takes ~1 minute).
+First run of DeepFace may download AI models.
